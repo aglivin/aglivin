@@ -1,15 +1,19 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Andrei Glivinschi. Raw data in. Tested tables out." width="100%">
+  <img src="assets/banner-light.svg" alt="Andrei Glivinschi. Data Engineering and AI." width="100%">
 </picture>
 
-I build data platforms that you can rebuild from a Git repository: infrastructure,
-pipelines, access rights and tests are all code. Every project below runs on
-synthetic data, so you can read it, copy it and break it.
+I design and build data platforms and AI agents on Databricks, Microsoft Fabric and Azure, with 8+ years of experience.
+Infrastructure, pipelines, access rights and tests are all code, so a platform can be rebuilt from a Git repository.
+Every project below runs on synthetic data: you can read it, copy it and break it.
 
-<a href="https://www.linkedin.com/in/andrei-glivinschi/"><b>Connect with me on LinkedIn</b></a>
+<p>
+  <a href="https://www.linkedin.com/in/andrei-glivinschi/"><img src="https://img.shields.io/badge/LinkedIn-Andrei%20Glivinschi-F08A35?style=for-the-badge&logo=linkedin&logoColor=F6DCB0&labelColor=1D110C" alt="LinkedIn"></a>
+  <a href="https://orbitaldatacrew.com"><img src="https://img.shields.io/badge/Website-orbitaldatacrew.com-D9591F?style=for-the-badge&logo=googlechrome&logoColor=F6DCB0&labelColor=1D110C" alt="Website"></a>
+  <a href="mailto:andrei.glivinschi@orbitaldatacrew.com"><img src="https://img.shields.io/badge/Email-andrei.glivinschi%40orbitaldatacrew.com-A93A12?style=for-the-badge&logo=gmail&logoColor=F6DCB0&labelColor=1D110C" alt="Email"></a>
+</p>
 
-## See it run
+## Featured projects
 
 <table>
 <tr>
@@ -28,7 +32,7 @@ synthetic data, so you can read it, copy it and break it.
 </tr>
 </table>
 
-## Smaller, quick to read
+## Also on GitHub
 
 - [support-ticket-triage-api](https://github.com/aglivin/support-ticket-triage-api):
   a FastAPI service that sorts support tickets with an LLM. It masks personal data,
@@ -36,7 +40,30 @@ synthetic data, so you can read it, copy it and break it.
 - [listenbrainz-etl-duckdb](https://github.com/aglivin/listenbrainz-etl-duckdb):
   a small ETL into DuckDB that you can run twice without double counting.
 
-## What I work with
+## What I build
 
-Databricks, Microsoft Fabric, Snowflake, PySpark, dbt, Airflow, Terraform, Python,
-SQL, GitHub Actions.
+- **Data platform architecture** on Databricks, Microsoft Fabric and Azure, defined as code.
+- **Pipelines and data quality**: Spark and dbt pipelines with tests on every layer.
+- **Governance and CI/CD automation**: Unity Catalog, Asset Bundles and Terraform, released through GitHub Actions.
+- **AI agents and MCP** on governed data: Genie agents and MCP servers that respect access rights.
+
+## Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Databricks-F08A35?style=flat-square&logo=databricks&logoColor=F6DCB0&labelColor=1D110C" alt="Databricks">
+  <img src="https://img.shields.io/badge/Microsoft%20Fabric-F08A35?style=flat-square&logo=microsoft&logoColor=F6DCB0&labelColor=1D110C" alt="Microsoft Fabric">
+  <img src="https://img.shields.io/badge/Azure-F08A35?style=flat-square&logo=microsoftazure&logoColor=F6DCB0&labelColor=1D110C" alt="Azure">
+  <img src="https://img.shields.io/badge/PySpark-F08A35?style=flat-square&logo=apachespark&logoColor=F6DCB0&labelColor=1D110C" alt="PySpark and Apache Spark">
+  <img src="https://img.shields.io/badge/dbt-F08A35?style=flat-square&logo=dbt&logoColor=F6DCB0&labelColor=1D110C" alt="dbt">
+  <img src="https://img.shields.io/badge/Airflow-F08A35?style=flat-square&logo=apacheairflow&logoColor=F6DCB0&labelColor=1D110C" alt="Airflow">
+  <img src="https://img.shields.io/badge/Terraform-F08A35?style=flat-square&logo=terraform&logoColor=F6DCB0&labelColor=1D110C" alt="Terraform">
+  <img src="https://img.shields.io/badge/Python-F08A35?style=flat-square&logo=python&logoColor=F6DCB0&labelColor=1D110C" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-F08A35?style=flat-square&labelColor=1D110C" alt="SQL">
+  <img src="https://img.shields.io/badge/Power%20BI-F08A35?style=flat-square&logo=powerbi&logoColor=F6DCB0&labelColor=1D110C" alt="Power BI">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-F08A35?style=flat-square&logo=githubactions&logoColor=F6DCB0&labelColor=1D110C" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Snowflake-F08A35?style=flat-square&logo=snowflake&logoColor=F6DCB0&labelColor=1D110C" alt="Snowflake">
+</p>
+
+## Certifications
+
+Microsoft DP-600 (Fabric Analytics Engineer) · Microsoft DP-700 (Fabric Data Engineer) · Databricks Certified Data Engineer Associate
