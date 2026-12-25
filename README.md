@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Andrei Glivinschi. Data Engineering and AI." width="100%">
-</picture>
+<a href="https://orbitaldatacrew.com"><img src="assets/banner.png" alt="Orbital Data Crew. Data platforms and AI agents on Databricks, Microsoft Fabric, Azure and Snowflake." width="100%"></a>
 
 I design and build data platforms and AI agents on Databricks, Microsoft Fabric and Azure, with 8+ years of experience.
 Infrastructure, pipelines, access rights and tests are all code, so a platform can be rebuilt from a Git repository.
