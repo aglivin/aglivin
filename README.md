@@ -57,15 +57,15 @@ The data in these four projects is synthetic.
 
 <p>
   <img src="https://img.shields.io/badge/Databricks-FFB85C?style=flat-square&logo=databricks&logoColor=FFF0E8&labelColor=1D0C1A" alt="Databricks">
-  <img src="https://img.shields.io/badge/Microsoft%20Fabric-FFB85C?style=flat-square&labelColor=1D0C1A" alt="Microsoft Fabric">
-  <img src="https://img.shields.io/badge/Azure-FFB85C?style=flat-square&labelColor=1D0C1A" alt="Azure">
+  <img src="https://img.shields.io/badge/Microsoft%20Fabric-FFB85C?style=flat-square" alt="Microsoft Fabric">
+  <img src="https://img.shields.io/badge/Azure-FFB85C?style=flat-square" alt="Azure">
   <img src="https://img.shields.io/badge/PySpark-FFB85C?style=flat-square&logo=apachespark&logoColor=FFF0E8&labelColor=1D0C1A" alt="PySpark and Apache Spark">
-  <img src="https://img.shields.io/badge/dbt-FFB85C?style=flat-square&labelColor=1D0C1A" alt="dbt">
+  <img src="https://img.shields.io/badge/dbt-FFB85C?style=flat-square" alt="dbt">
   <img src="https://img.shields.io/badge/Airflow-FFB85C?style=flat-square&logo=apacheairflow&logoColor=FFF0E8&labelColor=1D0C1A" alt="Airflow">
   <img src="https://img.shields.io/badge/Terraform-FFB85C?style=flat-square&logo=terraform&logoColor=FFF0E8&labelColor=1D0C1A" alt="Terraform">
   <img src="https://img.shields.io/badge/Python-FFB85C?style=flat-square&logo=python&logoColor=FFF0E8&labelColor=1D0C1A" alt="Python">
-  <img src="https://img.shields.io/badge/SQL-FFB85C?style=flat-square&labelColor=1D0C1A" alt="SQL">
-  <img src="https://img.shields.io/badge/Power%20BI-FFB85C?style=flat-square&labelColor=1D0C1A" alt="Power BI">
+  <img src="https://img.shields.io/badge/SQL-FFB85C?style=flat-square" alt="SQL">
+  <img src="https://img.shields.io/badge/Power%20BI-FFB85C?style=flat-square" alt="Power BI">
   <img src="https://img.shields.io/badge/GitHub%20Actions-FFB85C?style=flat-square&logo=githubactions&logoColor=FFF0E8&labelColor=1D0C1A" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/Snowflake-FFB85C?style=flat-square&logo=snowflake&logoColor=FFF0E8&labelColor=1D0C1A" alt="Snowflake">
 </p>
