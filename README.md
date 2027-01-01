@@ -1,41 +1,45 @@
 <a href="https://orbitaldatacrew.com"><img src="assets/banner.png" alt="Orbital Data Crew. Data platforms and AI agents on Databricks, Microsoft Fabric, Azure and Snowflake." width="100%"></a>
 
+I am Andrei Glivinschi, a freelance data engineer in Graz. My firm is Orbital Data Crew.
 I design and build data platforms and AI agents on Databricks, Microsoft Fabric and Azure, with 8+ years of experience.
-Infrastructure, pipelines, access rights and tests are all code, so a platform can be rebuilt from a Git repository.
-Every project below runs on synthetic data: you can read it, copy it and break it.
+I keep infrastructure, pipelines, access rights and tests in code, so a platform can be rebuilt from a Git repository.
 
 <p>
-  <a href="https://www.linkedin.com/in/andrei-glivinschi/"><img src="https://img.shields.io/badge/LinkedIn-Andrei%20Glivinschi-F08A35?style=for-the-badge&logo=linkedin&logoColor=F6DCB0&labelColor=1D110C" alt="LinkedIn"></a>
-  <a href="https://orbitaldatacrew.com"><img src="https://img.shields.io/badge/Website-orbitaldatacrew.com-D9591F?style=for-the-badge&logo=googlechrome&logoColor=F6DCB0&labelColor=1D110C" alt="Website"></a>
-  <a href="mailto:andrei.glivinschi@orbitaldatacrew.com"><img src="https://img.shields.io/badge/Email-andrei.glivinschi%40orbitaldatacrew.com-A93A12?style=for-the-badge&logo=gmail&logoColor=F6DCB0&labelColor=1D110C" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/andrei-glivinschi/"><img src="https://img.shields.io/badge/LinkedIn-Andrei%20Glivinschi-FFB85C?style=for-the-badge&labelColor=1D0C1A" alt="LinkedIn"></a>
+  <a href="https://orbitaldatacrew.com"><img src="https://img.shields.io/badge/Website-orbitaldatacrew.com-FFB85C?style=for-the-badge&logo=googlechrome&logoColor=FFF0E8&labelColor=1D0C1A" alt="Website"></a>
+  <a href="mailto:andrei.glivinschi@orbitaldatacrew.com"><img src="https://img.shields.io/badge/Email-andrei.glivinschi%40orbitaldatacrew.com-FFB85C?style=for-the-badge&logo=gmail&logoColor=FFF0E8&labelColor=1D0C1A" alt="Email"></a>
 </p>
 
 ## Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://aglivin.github.io/fabric-lab/"><img src="assets/fabric-lab.png" alt="Interactive tour of the Microsoft Fabric lab"></a>
-<br><b><a href="https://github.com/aglivin/fabric-lab">fabric-lab</a></b>
-<br>A Microsoft Fabric platform as code: six Terraform stacks, row and column security driven by data, release through test to production.
-<br><a href="https://aglivin.github.io/fabric-lab/">Take the tour</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://aglivin.github.io/vault-lakehouse-migration/site/index.html"><img src="assets/vault-lakehouse-migration.png" alt="Interactive map of the Data Vault migration"></a>
-<br><b><a href="https://github.com/aglivin/vault-lakehouse-migration">vault-lakehouse-migration</a></b>
-<br>A Data Vault that survives a new source system and a move from Snowflake to Databricks: 73 dbt models, 231 dbt tests.
-<br><a href="https://aglivin.github.io/vault-lakehouse-migration/site/index.html">Open the project map</a>
-</td>
-</tr>
-</table>
+The data in these four projects is synthetic.
 
-## Also on GitHub
+<p align="center">
+  <a href="https://github.com/aglivin/databricks-agent-lab"><img src="assets/databricks-agent-lab.png" alt="databricks-agent-lab: question, tool, rule, answer" width="410"></a>
+  <a href="https://github.com/aglivin/fabric-lab"><img src="assets/fabric-lab.png" alt="fabric-lab: a Microsoft Fabric platform as code" width="410"></a>
+  <a href="https://github.com/aglivin/vault-lakehouse-migration"><img src="assets/vault-lakehouse-migration.png" alt="vault-lakehouse-migration: Data Vault from Snowflake to Databricks" width="410"></a>
+  <a href="https://github.com/aglivin/macro-rescue"><img src="assets/macro-rescue.png" alt="macro-rescue: from an Excel macro to a tested process" width="410"></a>
+</p>
 
-- [support-ticket-triage-api](https://github.com/aglivin/support-ticket-triage-api):
-  a FastAPI service that sorts support tickets with an LLM. It masks personal data,
-  drops duplicates and retries.
-- [listenbrainz-etl-duckdb](https://github.com/aglivin/listenbrainz-etl-duckdb):
-  a small ETL into DuckDB that you can run twice without double counting.
+- **[databricks-agent-lab](https://github.com/aglivin/databricks-agent-lab)**: a small order-support agent with offline tests and MLflow evaluation, first project of a planned video series. [Step-by-step guide](https://github.com/aglivin/databricks-agent-lab/blob/main/01-build-test-deploy-agent/README.md)
+- **[fabric-lab](https://github.com/aglivin/fabric-lab)**: six Terraform stacks, row and column security driven by data, release from dev to test to production. [Take the tour](https://aglivin.github.io/fabric-lab/)
+- **[vault-lakehouse-migration](https://github.com/aglivin/vault-lakehouse-migration)**: a Data Vault that survives a source-system change and a move to Databricks, with 73 dbt models and 231 dbt tests. [Open the project map](https://aglivin.github.io/vault-lakehouse-migration/site/index.html)
+- **[macro-rescue](https://github.com/aglivin/macro-rescue)**: reads an undocumented Excel macro, proves what it does and replaces it with a tested process. [Live demo](https://aglivin.github.io/macro-rescue/)
+
+## More projects
+
+**AI agents**
+
+- [support-ticket-triage-api](https://github.com/aglivin/support-ticket-triage-api): a FastAPI service that masks personal data and triages support tickets with an LLM.
+
+**Data platforms**
+
+- [k8s-lab](https://github.com/aglivin/k8s-lab): a data platform on local Kubernetes with Kafka, ClickHouse, dbt and Airflow.
+- [listenbrainz-etl-duckdb](https://github.com/aglivin/listenbrainz-etl-duckdb): an ETL into DuckDB where a second run loads no new rows.
+
+**Tools**
+
+- [databricks-trainer](https://github.com/aglivin/databricks-trainer): lessons, interview questions and a local RAG agent for Databricks interviews and certifications.
 
 ## What I build
 
@@ -47,18 +51,18 @@ Every project below runs on synthetic data: you can read it, copy it and break i
 ## Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Databricks-F08A35?style=flat-square&logo=databricks&logoColor=F6DCB0&labelColor=1D110C" alt="Databricks">
-  <img src="https://img.shields.io/badge/Microsoft%20Fabric-F08A35?style=flat-square&logo=microsoft&logoColor=F6DCB0&labelColor=1D110C" alt="Microsoft Fabric">
-  <img src="https://img.shields.io/badge/Azure-F08A35?style=flat-square&logo=microsoftazure&logoColor=F6DCB0&labelColor=1D110C" alt="Azure">
-  <img src="https://img.shields.io/badge/PySpark-F08A35?style=flat-square&logo=apachespark&logoColor=F6DCB0&labelColor=1D110C" alt="PySpark and Apache Spark">
-  <img src="https://img.shields.io/badge/dbt-F08A35?style=flat-square&logo=dbt&logoColor=F6DCB0&labelColor=1D110C" alt="dbt">
-  <img src="https://img.shields.io/badge/Airflow-F08A35?style=flat-square&logo=apacheairflow&logoColor=F6DCB0&labelColor=1D110C" alt="Airflow">
-  <img src="https://img.shields.io/badge/Terraform-F08A35?style=flat-square&logo=terraform&logoColor=F6DCB0&labelColor=1D110C" alt="Terraform">
-  <img src="https://img.shields.io/badge/Python-F08A35?style=flat-square&logo=python&logoColor=F6DCB0&labelColor=1D110C" alt="Python">
-  <img src="https://img.shields.io/badge/SQL-F08A35?style=flat-square&labelColor=1D110C" alt="SQL">
-  <img src="https://img.shields.io/badge/Power%20BI-F08A35?style=flat-square&logo=powerbi&logoColor=F6DCB0&labelColor=1D110C" alt="Power BI">
-  <img src="https://img.shields.io/badge/GitHub%20Actions-F08A35?style=flat-square&logo=githubactions&logoColor=F6DCB0&labelColor=1D110C" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Snowflake-F08A35?style=flat-square&logo=snowflake&logoColor=F6DCB0&labelColor=1D110C" alt="Snowflake">
+  <img src="https://img.shields.io/badge/Databricks-FFB85C?style=flat-square&logo=databricks&logoColor=FFF0E8&labelColor=1D0C1A" alt="Databricks">
+  <img src="https://img.shields.io/badge/Microsoft%20Fabric-FFB85C?style=flat-square" alt="Microsoft Fabric">
+  <img src="https://img.shields.io/badge/Azure-FFB85C?style=flat-square" alt="Azure">
+  <img src="https://img.shields.io/badge/PySpark-FFB85C?style=flat-square&logo=apachespark&logoColor=FFF0E8&labelColor=1D0C1A" alt="PySpark and Apache Spark">
+  <img src="https://img.shields.io/badge/dbt-FFB85C?style=flat-square" alt="dbt">
+  <img src="https://img.shields.io/badge/Airflow-FFB85C?style=flat-square&logo=apacheairflow&logoColor=FFF0E8&labelColor=1D0C1A" alt="Airflow">
+  <img src="https://img.shields.io/badge/Terraform-FFB85C?style=flat-square&logo=terraform&logoColor=FFF0E8&labelColor=1D0C1A" alt="Terraform">
+  <img src="https://img.shields.io/badge/Python-FFB85C?style=flat-square&logo=python&logoColor=FFF0E8&labelColor=1D0C1A" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-FFB85C?style=flat-square" alt="SQL">
+  <img src="https://img.shields.io/badge/Power%20BI-FFB85C?style=flat-square" alt="Power BI">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-FFB85C?style=flat-square&logo=githubactions&logoColor=FFF0E8&labelColor=1D0C1A" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Snowflake-FFB85C?style=flat-square&logo=snowflake&logoColor=FFF0E8&labelColor=1D0C1A" alt="Snowflake">
 </p>
 
 ## Certifications
