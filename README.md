@@ -7,7 +7,6 @@ I keep infrastructure, pipelines, access rights and tests in code, so a platform
 <p>
   <a href="https://www.linkedin.com/in/andrei-glivinschi/"><img src="https://img.shields.io/badge/LinkedIn-Andrei%20Glivinschi-FFB85C?style=for-the-badge&labelColor=1D0C1A" alt="LinkedIn"></a>
   <a href="https://orbitaldatacrew.com"><img src="https://img.shields.io/badge/Website-orbitaldatacrew.com-FFB85C?style=for-the-badge&logo=googlechrome&logoColor=FFF0E8&labelColor=1D0C1A" alt="Website"></a>
-  <a href="https://www.youtube.com/@andreiglivinschi2761"><img src="https://img.shields.io/badge/YouTube-Andrei%20Glivinschi-FFB85C?style=for-the-badge&logo=youtube&logoColor=FFF0E8&labelColor=1D0C1A" alt="YouTube"></a>
   <a href="mailto:andrei.glivinschi@orbitaldatacrew.com"><img src="https://img.shields.io/badge/Email-andrei.glivinschi%40orbitaldatacrew.com-FFB85C?style=for-the-badge&logo=gmail&logoColor=FFF0E8&labelColor=1D0C1A" alt="Email"></a>
 </p>
 
@@ -22,7 +21,7 @@ The data in these four projects is synthetic.
   <a href="https://github.com/aglivin/macro-rescue"><img src="assets/macro-rescue.png" alt="macro-rescue: from an Excel macro to a tested process" width="410"></a>
 </p>
 
-- **[databricks-agent-lab](https://github.com/aglivin/databricks-agent-lab)**: a small order-support agent with offline tests and MLflow evaluation, one folder per video. [Step-by-step guide](https://github.com/aglivin/databricks-agent-lab/blob/main/01-build-test-deploy-agent/README.md)
+- **[databricks-agent-lab](https://github.com/aglivin/databricks-agent-lab)**: a small order-support agent with offline tests and MLflow evaluation, first project of a planned video series. [Step-by-step guide](https://github.com/aglivin/databricks-agent-lab/blob/main/01-build-test-deploy-agent/README.md)
 - **[fabric-lab](https://github.com/aglivin/fabric-lab)**: six Terraform stacks, row and column security driven by data, release from dev to test to production. [Take the tour](https://aglivin.github.io/fabric-lab/)
 - **[vault-lakehouse-migration](https://github.com/aglivin/vault-lakehouse-migration)**: a Data Vault that survives a source-system change and a move to Databricks, with 73 dbt models and 231 dbt tests. [Open the project map](https://aglivin.github.io/vault-lakehouse-migration/site/index.html)
 - **[macro-rescue](https://github.com/aglivin/macro-rescue)**: reads an undocumented Excel macro, proves what it does and replaces it with a tested process. [Live demo](https://aglivin.github.io/macro-rescue/)
@@ -37,10 +36,6 @@ The data in these four projects is synthetic.
 
 - [k8s-lab](https://github.com/aglivin/k8s-lab): a data platform on local Kubernetes with Kafka, ClickHouse, dbt and Airflow.
 - [listenbrainz-etl-duckdb](https://github.com/aglivin/listenbrainz-etl-duckdb): an ETL into DuckDB where a second run loads no new rows.
-
-**Governance**
-
-- [entra-databricks-access-lab](https://github.com/aglivin/entra-databricks-access-lab/pull/1): Microsoft Entra ID groups drive access to Databricks reports, so far as code and mock tests only.
 
 **Tools**
 
