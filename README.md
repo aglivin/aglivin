@@ -10,6 +10,13 @@ I keep infrastructure, pipelines, access rights and tests in code, so a platform
   <a href="mailto:andrei.glivinschi@orbitaldatacrew.com"><img src="https://img.shields.io/badge/Email-andrei.glivinschi%40orbitaldatacrew.com-FFB85C?style=for-the-badge&logo=gmail&logoColor=FFF0E8&labelColor=1D0C1A" alt="Email"></a>
 </p>
 
+## Free Databricks training app
+
+**[Databricks Trainer](https://aglivin.github.io/databricks-trainer/)** helps you prepare for a Databricks interview or certification: 69 lessons with diagrams, 82 interview questions and 7 architectures in English, German and Russian.
+The web app is free, needs no account and works on a phone. The repository adds a local RAG agent for mock interviews. [Open the app](https://aglivin.github.io/databricks-trainer/) · [Read the code](https://github.com/aglivin/databricks-trainer)
+
+Independent project, not affiliated with Databricks.
+
 ## Featured projects
 
 The data in these four projects is synthetic.
@@ -36,10 +43,6 @@ The data in these four projects is synthetic.
 
 - [k8s-lab](https://github.com/aglivin/k8s-lab): a data platform on local Kubernetes with Kafka, ClickHouse, dbt and Airflow.
 - [listenbrainz-etl-duckdb](https://github.com/aglivin/listenbrainz-etl-duckdb): an ETL into DuckDB where a second run loads no new rows.
-
-**Tools**
-
-- [databricks-trainer](https://github.com/aglivin/databricks-trainer): lessons, interview questions and a local RAG agent for Databricks interviews and certifications.
 
 ## What I build
 
